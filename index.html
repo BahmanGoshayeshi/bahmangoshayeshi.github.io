@@ -1,0 +1,1742 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta content="text/html; charset=utf-8" http-equiv="Content-Type" />
+  <meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport" />
+  <meta content="" name="description" />
+  <meta content="" name="author" />
+  <title>
+    Bahman Goshayeshi | Personal Website
+  </title>
+  
+  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="css/lightbox.css" rel="stylesheet" />
+  
+  <link href="css/skills.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:100,200,300,400,500,600,700,800,900"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i,800,800i"
+    rel="stylesheet" />
+  <link href="vendor/font-awesome/css/font-awesome.min.css" rel="stylesheet" />
+  <link href="vendor/devicons/css/devicons.min.css" rel="stylesheet" />
+  <link href="vendor/simple-line-icons/css/simple-line-icons.css" rel="stylesheet" />
+  
+  <link href="css/resume.min.css?v=2025-08-12-1" rel="stylesheet" />
+  <style type="text/css">
+    @media (max-height: 380px) and (min-height: 260px) {
+      .navbar-collapse.collapse.show {
+        max-height: 200px;
+        overflow-y: auto;
+      }
+    }
+
+    @media (max-height: 260px) {
+      .navbar-collapse.collapse.show {
+        max-height: 150px;
+        overflow-y: auto;
+      }
+    }
+
+    @media screen and (max-width: 600px) {
+      table {
+        font-size: 3vw;
+      }
+
+      .firstPage {
+        font-size: 11vw;
+      }
+    }
+  </style>
+  <style type="text/css">
+    .back-image {
+      background-image: url("images/ContactBackground.jpg");
+      background-color: #cccccc;
+      background-position: 100% 0;
+      background-repeat: no-repeat;
+      background-size: cover;
+      position: relative;
+    }
+  </style>
+  <style type="text/css">
+    p {
+      text-indent: 15px;
+      text-align: justify;
+      text-justify: inter-word;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      text-align: justify;
+    }
+
+    .btn {
+      background-color: DodgerBlue;
+      border: none;
+      color: white;
+      padding: 6px 15px;
+      cursor: pointer;
+      font-size: 13px;
+    }
+
+    /* Darker background on mouse-over */
+    .btn:hover {
+      background-color: RoyalBlue;
+    }
+
+    .content {
+      padding: 0;
+      background: transparent;
+    }
+
+    .content .container-fluid {
+      padding-left: 0;
+      padding-right: 0;
+    }
+
+    /* Turn the image rows into a responsive grid */
+    .content .row {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+      gap: 16px;
+    }
+
+    /* Cards for each thumbnail */
+    .content .row a {
+      display: block;
+      width: 130px;
+      /* fixed width */
+      aspect-ratio: 1 / 1;
+      /* keep it square */
+      border-radius: 50%;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, .08);
+      transition: transform .15s ease, box-shadow .15s ease;
+      border: 1px solid #909092;
+    }
+
+    .content .row a:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    }
+
+    /* Thumbnails */
+    .content .row img {
+      width: 100%;
+      height: 100%;
+      /* uniform tiles */
+      object-fit: cover;
+      /* crop nicely */
+      display: block;
+    }
+
+    @media (max-width: 576px) {
+      .content .row img {
+        height: 130px;
+      }
+    }
+
+    /* Stronger card border + clip anything inside */
+    .project-card {
+      border: 2px solid #b5b7b9;
+      /* darker & bolder */
+      border-radius: 14px;
+      overflow: hidden;
+      /* prevents any child from spilling out */
+      box-sizing: border-box;
+    }
+
+    /* Make sure inner rows don’t create side overflow */
+    .project-card .row {
+      margin-left: 0;
+      margin-right: 0;
+    }
+
+    /* Thumbnails: no extra margins, no fixed sizes; let them scale */
+    .content .row a {
+      margin: 0 !important;
+    }
+
+    /* Two columns on md+; stack on sm */
+    .projects-row>.col-md-6 {
+      display: flex;
+    }
+
+    .project-card.h-100 {
+      width: 100%;
+    }
+
+    p {
+      text-indent: 0px;
+      text-align: justify;
+      text-justify: inter-word;
+    }
+    /* Certificates-only styling (safe & scoped) */
+    #certificates .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    #certificates .cert-card {
+      background: #ffffff;
+      /* border: 1.5px solid #4e4e4e; */
+      border-radius: 0px;
+      overflow: hidden;
+      /* box-shadow: 0 2px 10px rgba(0,0,0,.06); */
+      transition: transform .18s ease;
+    }
+    #certificates .cert-card:hover {
+      transform: translateY(-3px);
+      /* box-shadow: 0 10px 24px rgba(0,0,0,.12); */
+    }
+
+    /* Keep preview images SMALL inside the card (no full-scale) */
+    #certificates .cert-media {
+      display: block;
+      width: 100%;
+      max-height: 180px;     /* controls preview size */
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+    }
+    #certificates .cert-media img {
+      width: auto;           /* no full-width stretching */
+      height: 100%;          /* keeps proportion within box height */
+      object-fit: contain;   /* no cropping */
+    }
+
+    /* Remove paragraph indent ONLY here */
+    #certificates p { text-indent: 0; }
+  </style>
+  <link href="images/apple-icon-57x57.png" rel="apple-touch-icon" sizes="57x57" />
+  <link href="images/apple-icon-60x60.png" rel="apple-touch-icon" sizes="60x60" />
+  <link href="images/apple-icon-72x72.png" rel="apple-touch-icon" sizes="72x72" />
+  <link href="images/apple-icon-76x76.png" rel="apple-touch-icon" sizes="76x76" />
+  <link href="images/apple-icon-114x114.png" rel="apple-touch-icon" sizes="114x114" />
+  <link href="images/apple-icon-120x120.png" rel="apple-touch-icon" sizes="120x120" />
+  <link href="images/apple-icon-144x144.png" rel="apple-touch-icon" sizes="144x144" />
+  <link href="images/apple-icon-152x152.png" rel="apple-touch-icon" sizes="152x152" />
+  <link href="images/apple-icon-180x180.png" rel="apple-touch-icon" sizes="180x180" />
+  <link href="images/android-icon-192x192.png" rel="icon" sizes="192x192" type="image/png" />
+  <link href="images/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+  <link href="images/favicon-96x96.png" rel="icon" sizes="96x96" type="image/png" />
+  <link href="images/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png" />
+  <link href="images/manifest.json" rel="manifest" />
+  <meta content="#ffffff" name="msapplication-TileColor" />
+  <meta content="images/ms-icon-144x144.png" name="msapplication-TileImage" />
+  <meta content="#ffffff" name="theme-color" />
+</head>
+
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9CE3BT0E2J"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-9CE3BT0E2J');
+</script>
+<body id="page-top">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
+    <a class="navbar-brand js-scroll-trigger" href="#page-top">
+      <span class="d-block d-lg-none">
+        Welcome
+      </span>
+      <span class="d-none d-lg-block">
+        <img alt="" class="img-fluid img-profile rounded-circle mx-auto mb-2" src="img/profile.jpg" />
+      </span>
+    </a>
+    <button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"
+      class="navbar-toggler" data-target="#navbarSupportedContent" data-toggle="collapse" type="button">
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link js-scroll-trigger" href="#about">
+            About
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link js-scroll-trigger" href="#experience">
+            Experience
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link js-scroll-trigger" href="#projects">
+            Selected Projects
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link js-scroll-trigger" href="#interests">
+            Interests
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link js-scroll-trigger" href="#skills">
+            Technical Skills
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link js-scroll-trigger" href="#certificates">
+            Certificates
+          </a>
+        </li>
+        
+        <li class="nav-item">
+          <a class="nav-link js-scroll-trigger" href="#contact">
+            Contact
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+  <div class="container-fluid p-0">
+    <section class="resume-section p-3 p-lg-5 d-flex d-column" id="about">
+      <div class="my-auto">
+        <h1 class="firstPage mb-0">
+          Bahman
+          <span class="text-primary">
+            Goshayeshi
+          </span>
+        </h1>
+        <div class="subheading mb-5">
+          <a href="mailto:bahman.goshayeshi@gmail.com">
+            bahman.goshayeshi@gmail.com
+          </a>
+          
+        </div>
+        <p class="mb-5">
+          I am an accomplished chemical and process engineer with over a decade of combined industrial and research experience. I excel in leading technical projects, optimizing complex processes, and delivering innovative, practical solutions that drive operational success.
+          <br />
+          Please scroll down if you want to know me better.
+        </p>
+        <ul class="list-inline list-social-icons mb-0">
+          <li class="list-inline-item">
+            <a aria-label="Project" href="https://www.c-planet.eu/esr10" target="_blank">
+              <span class="fa-stack fa-lg">
+                <i class="fa fa-circle fa-stack-2x">
+                </i>
+                <i class="fa fa-external-link fa-stack-1x fa-inverse">
+                </i>
+              </span>
+            </a>
+          </li>
+          <li class="list-inline-item">
+            <a href="https://Twitter.com/bgoshayeshi" target="_blank">
+              <span class="fa-stack fa-lg">
+                <i class="fa fa-circle fa-stack-2x">
+                </i>
+                <i class="fa fa-twitter fa-stack-1x fa-inverse">
+                </i>
+              </span>
+            </a>
+          </li>
+          <li class="list-inline-item">
+            <a href="https://linkedin.com/in/bahman-goshayeshi" target="_blank">
+              <span class="fa-stack fa-lg">
+                <i class="fa fa-circle fa-stack-2x">
+                </i>
+                <i class="fa fa-linkedin fa-stack-1x fa-inverse">
+                </i>
+              </span>
+            </a>
+          </li>
+          <li class="list-inline-item">
+            <a aria-label="GitHub" href="https://github.com/bahmangoshayeshi" target="_blank">
+              <span class="fa-stack fa-lg">
+                <i class="fa fa-circle fa-stack-2x">
+                </i>
+                <i class="fa fa-github fa-stack-1x fa-inverse">
+                </i>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="experience">
+      <div class="my-auto">
+        <h2 class="mb-5">
+          Experience
+        </h2>
+        <div class="resume-item d-flex flex-column flex-md-row mb-5">
+          <div class="resume-content mr-auto">
+            <h3 class="mb-0">Postdoctoral Researcher</h3>
+            <div class="subheading mb-3">
+              <a href="https://www.uantwerpen.be/en/" target="_blank">University of Antwerp</a> Antwerp, Belgium
+            </div>
+            <ul class="mb-2">
+              <li>Modeling the reliability and cost-effectiveness of safety systems in the chemical industry.</li>
+              <li>Developing simulation software in Python and collaborating with industrial partners.</li>
+            </ul>
+          </div>
+          <div class="resume-date text-md-right"><span class="text-primary">2026 - Present</span></div>
+        </div>
+        <div class="resume-item d-flex flex-column flex-md-row mb-5">
+          <div class="resume-content mr-auto">
+            <h3 class="mb-0">
+              PhD Researcher (Marie Sklodowska-Curie Fellow)
+            </h3>
+            <div class="subheading mb-0">
+              <a href="https://www.ugent.be/en" target="_blank">
+                Ghent University
+              </a>
+              <a href="https://www.lct.ugent.be/" style="color: #b7bd87" target="_blank">
+                - Laboratory for Chemical Technology (LCT) -
+              </a>
+              Ghent, Belgium
+            </div>
+            <div class="subheading mb-0">
+              <a href="https://www.auth.gr/en/homepage/" target="_blank">
+                Aristotle University of Thessaloniki
+              </a>
+              <a href="https://lpt.cheng.auth.gr/" style="color: #b7bd87" target="_blank">
+                - Laboratory of Petrochemical Technology (LPT) -
+              </a>
+              Thessaloniki, Greece
+            </div>
+            <p class="mb-0">
+              <a href="https://www.c-planet.eu/esr10" style="color: #1e4775" target="_blank">
+                Chemical recycling of plastic waste by catalyst and reactor engineering
+              </a>
+            </p>
+            <p class="mb-0">
+              Supervisor:
+              <a href="https://www.lct.ugent.be/people/kevin-m-van-geem" target="_blank">
+                Prof. dr. Kevin Van Geem
+              </a>
+            </p>
+            <p class="mb-3">
+              Supervisor:
+              <a href="https://lpt.cheng.auth.gr/dep_members/lemonidou-angeliki-a/" target="_blank">
+                Prof. dr. Angeliki A. Lemonidou
+              </a>
+            </p>
+            <ul class="mb-2">
+              <li>
+                Pilot-scale PS/PP/PE pyrolysis in Vortex reactor equipped with Extruder and advanced analytics.
+              </li>
+              <li>
+                Chemical recycling (pyrolysis, catalytic cracking, steam cracking) of plastics in bench & pilot scale
+                setups.
+              </li>
+              <li>
+                Material characterization (GCxGC, GC-FID/TCD/AED/MS, TGA/DSC, FTIR, Raman).
+              </li>
+              <li>
+                Reactor & kinetics modeling; Python/Cantera & Fortran.
+              </li>
+              <li>
+                Data analysis & visualization; authored reports and tooling used by researchers and industry partners.
+              </li>
+            </ul>
+          </div>
+          <div class="resume-date text-md-right">
+            <span class="text-primary">
+              Dec 2019 - Dec 2024
+            </span>
+          </div>
+        </div>
+        <div class="resume-item d-flex flex-column flex-md-row mb-5">
+          <div class="resume-content mr-auto">
+            <h3 class="mb-0">
+              Simulation Engineer (Internship)
+            </h3>
+            <div class="subheading mb-3">
+              <a href="https://www.avgi.be/" target="_blank">
+                AVGI
+              </a>
+              Ghent, Belgium
+            </div>
+            <ul class="mb-2">
+              <li>
+                Coupled reaction kinetics for polyolefins degradation with ODE solvers in Fortran.
+              </li>
+              <li>
+                Built a simple GUI and validation workflow for R&D use; collaborated closely with R&D.
+              </li>
+            </ul>
+          </div>
+          <div class="resume-date text-md-right">
+            <span class="text-primary">
+              Aug 2023 - Oct 2023
+            </span>
+          </div>
+        </div>
+        <div class="resume-item d-flex flex-column flex-md-row mb-5">
+          <div class="resume-content mr-auto">
+            <h3 class="mb-0">
+              ICT System Developer
+            </h3>
+            <div class="subheading mb-3">
+              <a href="https://veerasense.com/" target="_blank">
+                Veerasense
+              </a>
+              Mashhad, Iran
+            </div>
+            <ul class="mb-2">
+              <li>
+                Developed software managerial applications using C#, C/C++ and SQL.
+              </li>
+              <li>
+                Contributed to ML model development and optimization for industrial applications.
+              </li>
+            </ul>
+          </div>
+          <div class="resume-date text-md-right">
+            <span class="text-primary">
+              Jan 2019 - Dec 2019
+            </span>
+          </div>
+        </div>
+        <div class="resume-item d-flex flex-column flex-md-row mb-5">
+          <div class="resume-content mr-auto">
+            <h3 class="mb-0">
+              Process Engineer
+            </h3>
+            <div class="subheading mb-3">
+              <a href="https://bupc.ir/en/Contact-us" target="_blank">
+                Bushehr Petrochemical Company
+              </a>
+              Bushehr, Iran
+            </div>
+            <ul class="mb-2">
+              <li>
+                Supported process control and optimization; assisted commissioning and upgrades.
+              </li>
+              <li>
+                Participated in HAZOP and quality control; ran lab analyses and product testing.
+              </li>
+            </ul>
+          </div>
+          <div class="resume-date text-md-right">
+            <span class="text-primary">
+              Jun 2018 - Dec 2018
+            </span>
+          </div>
+        </div>
+        <div class="resume-item d-flex flex-column flex-md-row mb-5">
+          <div class="resume-content mr-auto">
+            <h3 class="mb-0">
+              Process Engineer
+            </h3>
+            <div class="subheading mb-3">
+              <a href="https://mapnagroup.com/?lang=en" target="_blank">
+                MAPNA Group
+              </a>
+              Tehran, Iran
+            </div>
+            <ul class="mb-2">
+              <li>
+                Performed process designa and modeling, heat & mass balances, and sensitivity analysis studies.
+              </li>
+              <li>
+                Process improvement; testing and valiating new technologies for carbon capture from natural gas power
+                plant.
+              </li>
+            </ul>
+          </div>
+          <div class="resume-date text-md-right">
+            <span class="text-primary">
+              Feb 2016 - Jan 2017
+            </span>
+          </div>
+        </div>
+        <div class="resume-item d-flex flex-column flex-md-row mb-5">
+          <div class="resume-content mr-auto">
+            <h3 class="mb-0">
+              Master of science
+            </h3>
+            <div class="subheading mb-0">
+              <a href="http://www.en.sharif.edu/" target="_blank">
+                Sharif University of Technology
+              </a>
+              <a href="https://che.sharif.edu/~cheweb/index.php?Lang=en" style="color: #b7bd87" target="_blank">
+                - Department of Chemical and Petroleum Engineering -
+              </a>
+              Tehran, Iran
+            </div>
+            <p class="mb-0">
+              <a href="http://library.sharif.ir/parvan/resource/428056/%D9%85%D8%AF%D9%84-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%88-%D8%B4%D8%A8%DB%8C%D9%87-%D8%B3%D8%A7%D8%B2%DB%8C-%D8%AF%DB%8C%D9%86%D8%A7%D9%85%DB%8C%DA%A9%DB%8C-%D8%B3%DB%8C%DA%A9%D9%84-%D8%AA%D8%B1%DA%A9%DB%8C%D8%A8%DB%8C-%DA%AF%D8%A7%D8%B2-%D8%B7%D8%A8%DB%8C%D8%B9%DB%8C-%D8%A8%D8%A7-%D8%AC%D8%AF%D8%A7%D8%B3%D8%A7%D8%B2%DB%8C-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%82%DB%8C-%D8%AF%DB%8C-%D8%A7%DA%A9%D8%B3%DB%8C%D8%AF%DA%A9%D8%B1%D8%A8%D9%86/&from=search&&query=sewgs&count=20&execute=true#!resource"
+                style="color: #1e4775" target="_blank">
+                Dynamic modelling and simulation of integrated pre-combustion CO<sub>2</sub> capture based on SEWGS
+                technology in natural gas combined cycle
+              </a>
+            </p>
+            <p class="mb-0">
+              Supervisor:
+              <a href="https://che.sharif.edu/~cheweb/index.php?Service=profile&Task=SHOW&Item=soltanieh"
+                target="_blank">
+                Prof. Mohammad Soltanieh
+              </a>
+            </p>
+            <ul class="mb-2">
+              <li>
+                Pilot-scale PS/PP/PE pyrolysis in Vortex reactor equipped with Extruder and advanced analytics.
+              </li>
+            </ul>
+          </div>
+          <div class="resume-date text-md-right">
+            <span class="text-primary">
+              Sep 2013 - Jan 2016
+            </span>
+          </div>
+        </div>
+      </div>
+      <div class="resume-item d-flex flex-column flex-md-row mb-5">
+        <div class="resume-content mr-auto">
+          <h3 class="mb-0">
+            Process Engineer (Internship)
+          </h3>
+          <div class="subheading mb-3">
+            <a href="https://www.tpco.ir/en-US/DouranPortal/1/page/Home" target="_blank">
+              Tabriz Petrochemical Company
+            </a>
+            Tabriz, Iran
+          </div>
+          <ul class="mb-2">
+            <li>
+              Produced PFDs / P&IDs; monitored operations from control room; supported QA tasks.
+            </li>
+          </ul>
+        </div>
+        <div class="resume-date text-md-right">
+          <span class="text-primary">
+            Sep 2012 - Feb 2013
+          </span>
+        </div>
+      </div>
+      <div class="resume-item d-flex flex-column flex-md-row">
+        <div class="resume-content mr-auto">
+          <h3 class="mb-0">
+            Bachelor of science
+          </h3>
+          <div class="subheading mb-0">
+            <a href="https://sut.ac.ir/en" target="_blank">
+              Tabriz University of Technology
+            </a>
+            <a href="https://www.sut.ac.ir/che/fa" style="color: #b7bd87" target="_blank">
+              - Department of Chemical Engineering -
+            </a>
+            Tabriz, Iran
+          </div>
+          <p class="mb-0">
+            <a style="color: #1e4775" target="_blank">
+              New methods for preventing formation of gas hydrates inside gas pipelines
+            </a>
+          </p>
+          <p class="mb-0">
+            Supervisors:
+            <a href="https://sut.ac.ir/che/fa/person/200/%D8%AC%D8%B9%D9%81%D8%B1-%D8%B5%D8%A7%D8%AF%D9%82-%D9%85%D9%82%D8%AF%D8%B3?language=fa&subdomain=che"
+              target="_blank">
+              Prof. Jafar Sadegh Moghaddas
+            </a>
+            ,
+            <a href="https://sut.ac.ir/pge/fa/person/365/%D8%AF%DA%A9%D8%AA%D8%B1-%D8%B3%DB%8C%D8%AF-%D8%B9%D9%84%DB%8C%D8%B1%D8%B6%D8%A7-%D8%B7%D8%A8%D8%A7%D8%B7%D8%A8%D8%A7%D8%A6%DB%8C-%D9%86%DA%98%D8%A7%D8%AF?language=fa&subdomain=pge"
+              target="_blank">
+              Prof. Alireza Tabatabae Nejad
+            </a>
+          </p>
+        </div>
+        <div class="resume-date text-md-right">
+          <span class="text-primary">
+            Feb 2008 - Sep 2012
+          </span>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="projects">
+    <div class="my-auto">
+      <h2 class="mb-5">Selected Projects</h2>
+      <div class="container-fluid px-0">
+        <div class="row projects-row">
+          
+          <div class="col-md-6 mb-4">
+            <div class="card project-card h-100">
+              <div class="card-body">
+                <h5 class="card-title mb-2">Pilot‑Scale Pyrolysis of Plastics</h5>
+                <p class="card-text">Operated a Vortex extruder setup for PS/PP/PE pyrolysis; built analytics pipeline
+                  (GC×GC/MS, TGA/DSC) to map product distributions and grade quality.</p>
+                <div class="content mb-3">
+                  <div class="container-fluid mb-3 mt-3">
+                    <div class="row">
+                      <a data-lightbox="Vortex" data-title="Vortex reactor setup at Laboratory for Chemical Technology (LCT), Ghent University, Belgium."
+                        href="img/Vortex-setup.jpg"><img alt="" class="mb-1 ml-1 responsive rounded" height="150"
+                          src="img/Vortex-setup.jpg" width="240" /></a>
+                      <a data-lightbox="Vortex"
+                        data-title="A schematic diagram of a vortex reactor setup in LCT for plastic pyrolysis."
+                        href="img/Vortex-schematic.jpg"><img alt="" class="mb-1 ml-1 responsive rounded" height="150"
+                          src="img/Vortex-schematic.jpg" width="240" /></a>
+                      <a data-lightbox="Vortex" data-title="Analysis section of the vortex reactor setup: Refinary gas analyzer (RGA)."
+                        href="img/RGA.JPG"><img alt="" class="mb-1 ml-1 responsive rounded" height="150"
+                          src="img/RGA.JPG" width="240" /></a>
+                      <a data-lightbox="Vortex" data-title="Analysis section of the vortex reactor setup: GC×GC - FID."
+                        href="img/GCGC.JPG"><img alt="" class="mb-1 ml-1 responsive rounded" height="150"
+                          src="img/GCGC.JPG" width="240" /></a>
+                      <a data-lightbox="Vortex" data-title="GC×GC chromatograms of polystyrene thermal pyrolysis."
+                        href="img/GCGC_results_PS.jpg"><img alt="" class="mb-1 ml-1 responsive rounded" height="150"
+                          src="img/GCGC_results_PS.jpg" width="240" /></a>
+                      <a data-lightbox="Vortex" data-title="Products of polystyrene thermal pyrolysis in vortex reactor."
+                        href="img/PS yield.jpg"><img alt="" class="mb-1 ml-1 responsive rounded" height="150"
+                          src="img/PS yield.jpg" width="240" /></a>
+                      <a data-lightbox="Vortex" data-title="Selfie during polyethylene thermal pyrolysis in vortex reactor."
+                        href="img/me_PE_Pyrolysis.jpg"><img alt="" class="mb-1 ml-1 responsive rounded" height="150"
+                          src="img/me_PE_Pyrolysis.jpg" width="240" /></a>
+                      <a data-lightbox="Vortex" data-title="Wax produced from polyethylene thermal pyrolysis." href="img/wax_PE.jpg"><img alt=""
+                          class="mb-1 ml-1 responsive rounded" height="150" src="img/wax_PE.jpg" width="240" /></a>
+                    </div>
+                  </div>
+                </div>
+
+                <div>
+                  <span class="badge badge-pill badge-primary">PS/PE/PP pyrolysis</span>
+                  <span class="badge badge-pill badge-primary">GC×GC-MS/FID</span>
+                  <span class="badge badge-pill badge-primary">GC-TCD</span>
+                  <span class="badge badge-pill badge-primary">Extrusion</span>
+                  <span class="badge badge-pill badge-primary">Data analysis</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          
+          <div class="col-md-6 mb-4">
+            <div class="card project-card h-100">
+              <div class="card-body">
+                <h5 class="card-title mb-2">Catalytic cracking of polyolefins</h5>
+                <p class="card-text">Modified and characterized HZSM-5 catalysts, and applied them in the catalytic
+                  cracking of polyolefin model compounds using a fixed-bed reactor.</p>
+                <div class="content mb-3">
+                  <div class="container-fluid mb-3 mt-3">
+                    <div class="row">
+                      <a data-lightbox="model" data-title="Fixed bed reactor setup at Aristotle University of Thessaloniki, Greece."
+                        href="img/auth-setup.jpg"><img alt="" class="mb-1 ml-1 responsive rounded" height="150"
+                          src="img/auth-setup.jpg" width="240" /></a>
+                      <a data-lightbox="model" data-title="Approaches for thermal/catalytic pyrolysis of polyolefins (polyethylene / polypropylene)."
+                        href="img/DirectPyoil.jpg"><img alt="" class="mb-1 ml-1 responsive rounded" height="150"
+                          src="img/DirectPyoil.jpg" width="240" /></a>
+                      <a data-lightbox="model" data-title="XRD of modified steam-treated and parent HZSM-5 catalysts."
+                        href="img/XRD.jpg"><img alt="" class="mb-1 ml-1 responsive rounded" height="150"
+                          src="img/XRD.jpg" width="240" /></a>
+                      <a data-lightbox="model" data-title="Me, during catalytic pyrolysis tests in fixed bed reactor."
+                        href="img/me_auth.jpg"><img alt="" class="mb-1 ml-1 responsive rounded" height="150"
+                          src="img/me_auth.jpg" width="240" /></a>
+                      <a data-lightbox="model"
+                        data-title="Overall olefins and naphthenes molar-based yields (%) from catalytic pyrolysis of 1-decene using parent and steam-treated catalysts under various conditions."
+                        href="img/cat_type.jpg"><img alt="" class="mb-1 ml-1 responsive rounded" height="150"
+                          src="img/cat_type.jpg" width="240" /></a>
+                      <a data-lightbox="model"
+                        data-title="Overall product distribution and molar yields (%) from catalytic pyrolysis of 1-decene and 1,9-decadiene using HZSM-5: st@800°C_4h catalyst at different temperatures."
+                        href="img/result_cat.jpg"><img alt="" class="mb-1 ml-1 responsive rounded" height="150"
+                          src="img/result_cat.jpg" width="240" /></a>
+                      <a data-lightbox="model"
+                        data-title="Catalytic pyrolysis of polyolefin (polyethylene / polypropylene) model compounds using modified HZSM-5 catalyst."
+                        href="img/GA-modelC.jpg"><img alt="" class="mb-1 ml-1 responsive rounded" height="150"
+                          src="img/GA-modelC.jpg" width="240" /></a>
+                    </div>
+                  </div>
+                </div>
+
+                <div>
+                  <span class="badge badge-pill badge-primary">Catalyst</span>
+                  <span class="badge badge-pill badge-primary">XRD</span>
+                  <span class="badge badge-pill badge-primary">BET</span>
+                  <span class="badge badge-pill badge-primary">FTIR</span>
+                  <span class="badge badge-pill badge-primary">ICP</span>
+                  <span class="badge badge-pill badge-primary">SEM-TEM</span>
+                  <span class="badge badge-pill badge-primary">GC-FID/TCD</span>
+                  <span class="badge badge-pill badge-primary">Data analysis</span>
+                  <span class="badge badge-pill badge-primary">Python</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 mb-4">
+            <div class="card project-card h-100">
+              <div class="card-body">
+                <h5 class="card-title mb-2">C-Planet Network Training Events</h5>
+                <p class="card-text">
+                  Participated in C-Planet Marie Skłodowska-Curie Network training events held across various European
+                  countries,
+                  focusing on plastic circularity, chemical recycling, and circular economy strategies.
+                  These events brought together selected researchers, industry professionals, and policymakers to share
+                  knowledge,
+                  develop skills, and foster collaborations towards sustainable plastic management.
+                </p>
+                <div class="content mb-3">
+                  <div class="container-fluid mb-3 mt-3">
+                    <div class="row">
+                      <a data-lightbox="cplanet" data-title="C-Planet Training Event held online during Covid."
+                        href="img/Cplanet1.jpg">
+                        <img alt="" class="mb-1 ml-1 responsive rounded" height="150" src="img/Cplanet1.jpg"
+                          width="240" />
+                      </a>
+                      <a data-lightbox="cplanet" data-title="C-Planet Training Event held in Thessaloniki, Greece."
+                        href="img/Cplanet3.jpg">
+                        <img alt="" class="mb-1 ml-1 responsive rounded" height="150" src="img/Cplanet3.jpg"
+                          width="240" />
+                      </a>
+                      <a data-lightbox="cplanet" data-title="Visit to lignite mine in cottbus, Germany."
+                        href="img/Cplanet4.jpg">
+                        <img alt="" class="mb-1 ml-1 responsive rounded" height="150" src="img/Cplanet4.jpg"
+                          width="240" />
+                      </a>
+                      <a data-lightbox="cplanet" data-title="Group Photo from C-Planet Event held in DTU, Denmark."
+                        href="img/Cplanet5.jpg">
+                        <img alt="" class="mb-1 ml-1 responsive rounded" height="150" src="img/Cplanet5.jpg"
+                          width="240" />
+                      </a>
+                      <a data-lightbox="cplanet"
+                        data-title="Group Photo from C-Planet Event held in AUTH, Greece, in this session we published our children book about plastic recycling with short stories."
+                        href="img/Cplanet6.jpg">
+                        <img alt="" class="mb-1 ml-1 responsive rounded" height="150" src="img/Cplanet6.jpg"
+                          width="240" />
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <span class="badge badge-pill badge-primary">C-Planet</span>
+                  <span class="badge badge-pill badge-primary">Circular Economy</span>
+                  <span class="badge badge-pill badge-primary">Plastic Circularity</span>
+                  <span class="badge badge-pill badge-primary">Sustainability</span>
+                  <span class="badge badge-pill badge-primary">Training Event</span>
+                  <span class="badge badge-pill badge-primary">EU Project</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="col-md-6 mb-4">
+            <div class="card project-card h-100">
+              <div class="card-body">
+                <h5 class="card-title mb-2">Hydrodynamics Study of Novel Reactor Setup</h5>
+                <p class="card-text">
+                  Conducted experimental studies on the hydrodynamics of the vortex regime in a stator–rotor vortex
+                  chamber reactor (STARVOC setup).
+                  The work involved analyzing pressure drops and capturing high-speed visualizations of the reactor bed
+                  using Lavision high-speed cameras
+                  at rotor speeds ranging from 100 to 800 rpm.
+                </p>
+                <div class="content mb-3">
+                  <div class="container-fluid mb-3 mt-3">
+                    <div class="row">
+                      <a data-lightbox="starvoc"
+                        data-title="Where I worked: Laboratory for Chemical Technology (LCT), Ghent, Belgium."
+                        href="img/LCT.jpg">
+                        <img alt="" class="mb-1 ml-1 responsive rounded" height="150" src="img/LCT.jpg" width="240" />
+                      </a>
+                      <a data-lightbox="starvoc" data-title="Pressure Drop Measurement in STARVOC Reactor using novel technique with accurate placements of pressure sensors."
+                        href="img/me_speedcamera.jpg">
+                        <img alt="" class="mb-1 ml-1 responsive rounded" height="150" src="img/me_speedcamera.jpg"
+                          width="240" />
+                      </a>
+                      <a data-lightbox="starvoc"
+                        data-title="STARVOC setup, Lavision high speed camera, control systems and the stator-rotor reactor."
+                        href="img/STARVOC.jpg">
+                        <img alt="" class="mb-1 ml-1 responsive rounded" height="150" src="img/STARVOC.jpg"
+                          width="240" />
+                      </a>
+                      <a data-lightbox="starvoc" data-title="Stator-rotor reactor." href="img/STARVOC2.jpg">
+                        <img alt="" class="mb-1 ml-1 responsive rounded" height="150" src="img/STARVOC2.jpg"
+                          width="240" />
+                      </a>
+                      <a data-lightbox="starvoc"
+                        data-title="Tracking the reactor bed via high speed cameras and pressure sensors during operation."
+                        href="img/STARVOC_vis.jpg">
+                        <img alt="" class="mb-1 ml-1 responsive rounded" height="150" src="img/STARVOC_vis.jpg"
+                          width="240" />
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <span class="badge badge-pill badge-primary">STARVOC</span>
+                  <span class="badge badge-pill badge-primary">Hydrodynamics</span>
+                  <span class="badge badge-pill badge-primary">Vortex Regime</span>
+                  <span class="badge badge-pill badge-primary">High-Speed Imaging</span>
+                  <span class="badge badge-pill badge-primary">Pressure Drop Analysis</span>
+                  <span class="badge badge-pill badge-primary">Experimental Study</span>
+                  <span class="badge badge-pill badge-primary">Python</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+
+
+          <div class="col-md-6 mb-4">
+            <div class="card project-card h-100">
+              <div class="card-body">
+                <h5 class="card-title mb-2">International Conferences & Scientific Presentations</h5>
+                <p class="card-text">
+                  Actively participated at renowned international conferences, panel discussions, research symposia, and
+                  collaborative project meetings held in Belgium, Netherlands, Germany, Denmark, Finland, Greece, USA.
+                  Demonstrated strong communication and networking skills by engaging with diverse academic, industrial,
+                  and policy stakeholders, fostering professional relationships and interdisciplinary collaboration.
+                </p>
+                <div class="content mb-3">
+                  <div class="container-fluid mb-3 mt-3">
+                    <div class="row">
+                      <a data-lightbox="presentations"
+                        data-title="Presentation my research at 28th International Symposium for Chemical Reaction Engineering (ISCRE 28) held in Turku, Finland"
+                        href="img/iscre.jpg">
+                        <img alt="" class="mb-1 ml-1 responsive rounded" height="150" src="img/iscre.jpg" width="240" />
+                      </a>
+                      <a data-lightbox="presentations" data-title="Presented a research poster at AUTH, Greece"
+                        href="img/poster.jpg">
+                        <img alt="" class="mb-1 ml-1 responsive rounded" height="150" src="img/poster.jpg"
+                          width="240" />
+                      </a>
+                      <a data-lightbox="presentations" data-title="Defending my master's thesis"
+                        href="img/master defence.jpg">
+                        <img alt="" class="mb-1 ml-1 responsive rounded" height="150" src="img/master defence.jpg"
+                          width="240" />
+                      </a>
+                      <a data-lightbox="presentations" data-title="My presentation at C-Planet event held in Greece"
+                        href="img/Cplanet2.jpg">
+                        <img alt="" class="mb-1 ml-1 responsive rounded" height="150" src="img/Cplanet2.jpg"
+                          width="240" />
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <span class="badge badge-pill badge-primary">Public Speaking</span>
+                  <span class="badge badge-pill badge-primary">International Conferences</span>
+                  <span class="badge badge-pill badge-primary">Scientific Communication</span>
+                  <span class="badge badge-pill badge-primary">Networking</span>
+                  <span class="badge badge-pill badge-primary">Collaboration</span>
+                  <span class="badge badge-pill badge-primary">Research Dissemination</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 mb-4">
+            <div class="card project-card h-100">
+              <div class="card-body">
+                <h5 class="card-title mb-2">Dynamic Modelling & Simulation of Pre-Combustion CO₂ Capture</h5>
+                <p class="card-text">Process design and optimization of an integrated pre-combustion CO₂ capture process
+                  using Sorption Enhanced Water Gas Shift (SEWGS) technology in a natural gas combined cycle. Process
+                  optimization of auto-thermal reforming, WGS, and SEWGS to enhance performance, CO₂ removal, and H₂
+                  production.</p>
+                <div class="content mb-3">
+                  <div class="container-fluid mb-3 mt-3">
+                    <div class="row">
+                      <a data-lightbox="sewgs" data-title="CO₂ capture processes" href="img/precombustion1.jpg"><img
+                          alt="" class="mb-1 ml-1 responsive rounded" height="150" src="img/precombustion1.jpg"
+                          width="240" /></a>
+                      <a data-lightbox="sewgs" data-title="Pre-Combustion CO₂ capture with SEWGS"
+                        href="img/precombustion2.jpg"><img alt="" class="mb-1 ml-1 responsive rounded" height="150"
+                          src="img/precombustion2.jpg" width="240" /></a>
+                      <a data-lightbox="sewgs" data-title="SEWGS vs WGS reactor" href="img/sewgs2.jpg"><img alt=""
+                          class="mb-1 ml-1 responsive rounded" height="150" src="img/sewgs2.jpg" width="240" /></a>
+                      <a data-lightbox="sewgs" data-title="8-reactor SEWGS setup (gPROMS)" href="img/sewgs4.jpg"><img
+                          alt="" class="mb-1 ml-1 responsive rounded" height="150" src="img/sewgs4.jpg"
+                          width="240" /></a>
+                      <a data-lightbox="sewgs" data-title="Auto-thermal reactor" href="img/auto1.jpg"><img alt=""
+                          class="mb-1 ml-1 responsive rounded" height="150" src="img/auto1.jpg" width="240" /></a>
+                      <a data-lightbox="sewgs" data-title="H<sub>2</sub> rich product composition"
+                        href="img/sewgs5.JPG"><img alt="" class="mb-1 ml-1 responsive rounded" height="150"
+                          src="img/sewgs5.JPG" width="240" /></a>
+                      
+                      <a data-lightbox="sewgs" data-title="Pressure in the first SEWGS reactor"
+                        href="img/sewgs7.JPG"><img alt="" class="mb-1 ml-1 responsive rounded" height="150"
+                          src="img/sewgs7.JPG" width="240" /></a>
+                      <a data-lightbox="sewgs" data-title="Temperature(K) in the first SEWGS reactor"
+                        href="img/sewgs8.jpg"><img alt="" class="mb-1 ml-1 responsive rounded" height="150"
+                          src="img/sewgs8.jpg" width="240" /></a>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <span class="badge badge-pill badge-primary">SEWGS</span>
+                  <span class="badge badge-pill badge-primary">Auto-thermal reforming</span>
+                  <span class="badge badge-pill badge-primary">gPROMS</span>
+                  <span class="badge badge-pill badge-primary">Aspen HYSYS</span>
+                  <span class="badge badge-pill badge-primary">MATLAB</span>
+                  <span class="badge badge-pill badge-primary">ANSYS Fluent (CFD)</span>
+                  <span class="badge badge-pill badge-primary">Process optimization</span>
+                  <span class="badge badge-pill badge-primary">Process design</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="col-md-6 mb-4">
+            <div class="card project-card h-100">
+              <div class="card-body">
+                <h5 class="card-title mb-2">Technical Design & Visualization Skills</h5>
+                <p class="card-text">
+                  Created detailed isometric illustrations, process schematics, and engineering diagrams 
+                  for technical documentation, presentations, and project deliverables. 
+                  Skilled in combining engineering accuracy with visual clarity using a range of professional design tools.
+                </p>
+                <div class="content mb-3">
+                  <div class="container-fluid mb-3 mt-3">
+                    <div class="row">
+                      <a data-lightbox="design" data-title="Designed the graphical abstract for a published co-authored research paper, later recognized among the most cited in its field." href="img/GA.jpg">
+                        <img alt="Isometric" class="mb-1 ml-1 responsive rounded" height="150" src="img/GA.jpg" width="240" />
+                      </a>
+                      <a data-lightbox="design" data-title="Designed an isometric view of the economic viability of plastic recycling through pyrolysis." href="img/pyrolysispackage.jpg">
+                        <img alt="Isometric" class="mb-1 ml-1 responsive rounded" height="150" src="img/pyrolysispackage.jpg" width="240" />
+                      </a>
+                      <a data-lightbox="design" data-title="" href="img/vision.jpg">
+                        <img alt="Isometric" class="mb-1 ml-1 responsive rounded" height="150" src="img/vision.jpg" width="240" />
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <span class="badge badge-pill badge-primary">Technical Illustration</span>
+                  <span class="badge badge-pill badge-primary">EdrawMax</span>
+                  <span class="badge badge-pill badge-primary">AutoCAD</span>
+                  <span class="badge badge-pill badge-primary">Adobe Illustrator</span>
+                  <span class="badge badge-pill badge-primary">SolidWorks</span>
+                  <span class="badge badge-pill badge-primary">Photoshop</span>
+                  <span class="badge badge-pill badge-primary">Isometric Drawing</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 mb-4">
+            <div class="card project-card h-100">
+              <div class="card-body">
+                <h5 class="card-title mb-2">Software Development</h5>
+                <p class="card-text">
+                  Developed AI-based tools including an expert system in C# for selecting the best equation of state for
+                  fluid property prediction,
+                  and fuzzy logic/neural network applications for process control and optimization.
+                  Created packages in C and Python for computational efficiency, and used MATLAB Simulink toolboxes for
+                  modeling.
+                </p>
+                <div class="content mb-3">
+                  <div class="container-fluid mb-3 mt-3">
+                    <div class="row">
+                      <a data-lightbox="expert" data-title="SQL Server table relationships" href="img/expert1.jpg">
+                        <img alt="" class="mb-1 ml-1 responsive rounded" height="150" src="img/expert1.jpg"
+                          width="240" />
+                      </a>
+                      <a data-lightbox="expert" data-title="GUI of property package predictor software developed based on machine learning and expert systems in C# and SQL." href="img/expert2.jpg">
+                        <img alt="" class="mb-1 ml-1 responsive rounded" height="150" src="img/expert2.jpg"
+                          width="240" />
+                      </a>
+                      <a data-lightbox="expert" data-title="This software was developed in Qt/C++ for heat transfer calculation of a stainles steel plate based on the user defined boundary conditions. The finitie element menthod was used for numerical calculation of the PDEs." href="img/heat.jpg">
+                        <img alt="" class="mb-1 ml-1 responsive rounded" height="150" src="img/heat.jpg"
+                          width="240" />
+                      </a>
+                      
+                      
+                      
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <span class="badge badge-pill badge-primary">Expert Systems</span>
+                  <span class="badge badge-pill badge-primary">Fuzzy Logic</span>
+                  <span class="badge badge-pill badge-primary">Neural Networks</span>
+                  <span class="badge badge-pill badge-primary">C#</span>
+                  <span class="badge badge-pill badge-primary">Python</span>
+                  <span class="badge badge-pill badge-primary">MATLAB</span>
+                  <span class="badge badge-pill badge-primary">Simulink</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="interests" class="interests-section pillars-layout" data-scope="interests-v3">
+    <div class="container">
+      <header class="section-head">
+        <h2 class="ix-title">Interests</h2>
+        <p class="ix-sub">Engineering foundations first — plastics circularity, process & reactor engineering — supported by modeling, CFD, and software craft.</p>
+      </header>
+
+      <ol class="pillars">
+        <li class="pillar">
+          <div class="badge" aria-hidden="true">01</div>
+          <div class="content">
+            <h3 class="ix-h3">Plastics Circularity & Chemical Recycling</h3>
+            <p class="ix-body">Thermal & catalytic pyrolysis, steam cracking, and solvent‑based routes for PP/PE/PS and beyond — from lab to pilot scale with rigorous kinetics and product analysis.</p>
+            <ul class="tags"><li>Kinetics</li><li>GC/GC×GC</li><li>Catalysis</li></ul>
+          </div>
+        </li>
+
+        <li class="pillar">
+          <div class="badge" aria-hidden="true">02</div>
+          <div class="content">
+            <h3 class="ix-h3">Process Engineering & Scale‑Up</h3>
+            <p class="ix-body">Process design, HAZOP mindset, heat & material balances, commissioning, and continuous improvement to translate chemistry into robust unit operations.</p>
+            <ul class="tags"><li>Process Design</li><li>Optimization</li><li>Pilot → Plant</li></ul>
+          </div>
+        </li>
+
+        <li class="pillar">
+          <div class="badge" aria-hidden="true">03</div>
+          <div class="content">
+            <h3 class="ix-h3">Reactor & Catalysis Engineering</h3>
+            <p class="ix-body">Reactor selection and design for multiphase systems; bridging lab data, transport phenomena, and reaction mechanisms to actionable reactor models.</p>
+            <ul class="tags"><li>Heat & Mass Transfer</li><li>Multiphase</li><li>Mechanisms</li></ul>
+          </div>
+        </li>
+
+        <li class="pillar">
+          <div class="badge" aria-hidden="true">04</div>
+          <div class="content">
+            <h3 class="ix-h3">Process Control & Operations</h3>
+            <p class="ix-body">PID and MPC thinking for stability and performance; data‑informed tuning and automation as levers for safer, more efficient plants.</p>
+            <ul class="tags"><li>PID/MPC</li><li>RTO</li><li>Automation</li></ul>
+          </div>
+        </li>
+
+        <li class="pillar">
+          <div class="badge" aria-hidden="true">05</div>
+          <div class="content">
+            <h3 class="ix-h3">Modeling, Simulation & CFD</h3>
+            <p class="ix-body">Model‑based decision‑making: mechanistic models coupled with CFD when geometry and multiphase flow matter.</p>
+            <ul class="tags"><li>OpenFOAM</li><li>Ansys Fluent</li><li>Cantera</li></ul>
+          </div>
+        </li>
+
+        <li class="pillar">
+          <div class="badge" aria-hidden="true">06</div>
+          <div class="content">
+            <h3 class="ix-h3">Scientific & Numerical Computing</h3>
+            <p class="ix-body">Numerics, optimization, and data analysis in service of engineering — not the other way around.</p>
+            <ul class="tags"><li>Python</li><li>Fortran</li><li>MATLAB</li></ul>
+          </div>
+        </li>
+
+        <li class="pillar">
+          <div class="badge" aria-hidden="true">07</div>
+          <div class="content">
+            <h3 class="ix-h3">Software Engineering & Automation</h3>
+            <p class="ix-body">Pragmatic tools to ship reliable workflows, from databases and APIs to dashboards; growing into embedded & PLC‑driven systems.</p>
+            <ul class="tags"><li>C#</li><li>SQL</li><li>Python APIs</li></ul>
+          </div>
+        </li>
+      </ol>
+    </div>
+
+    
+    <style>
+      /* Scope: only inside #interests[data-scope="interests-v3"] */
+      #interests[data-scope="interests-v3"].pillars-layout {
+        --bg: #162134;            /* dark navy */
+        --ink: #f1f5f9;           /* very light text */
+        --muted: #cbd5e1;         /* light muted */
+        --accent: #22d3ee;        /* bright cyan for contrast */
+        --rule: rgba(203,213,225,.65); /* much lighter dividers */
+        background: var(--bg);
+        color: var(--ink);
+        padding: 5rem 0 4rem;
+      }
+      #interests[data-scope="interests-v3"].pillars-layout .container { max-width: 1000px; margin: 0 auto; padding: 0 1.25rem; }
+
+      /* Headings: force color locally without affecting global h2/h3 rules */
+      #interests[data-scope="interests-v3"] .ix-title { color: var(--ink) !important; margin: 0 0 .35rem; font-size: clamp(1.8rem, 2vw + 1rem, 2.4rem); }
+      #interests[data-scope="interests-v3"] .ix-sub   { color: var(--muted) !important; margin: 0; }
+      #interests[data-scope="interests-v3"] .ix-h3    { color: var(--ink) !important; font-size: 1.05rem; margin: .1rem 0 .35rem; }
+      #interests[data-scope="interests-v3"] .ix-body  { color: var(--muted) !important; margin: 0 0 .6rem; line-height: 1.5; }
+
+      /* Section header styling */
+      #interests[data-scope="interests-v3"] .section-head { text-align: left; margin-bottom: 2rem; padding-left: 1rem; border-left: 4px solid var(--accent); }
+
+      /* Pillar list */
+      #interests[data-scope="interests-v3"] .pillars { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr; gap: 1.2rem; }
+      @media (min-width: 820px) { #interests[data-scope="interests-v3"] .pillars { grid-template-columns: 1fr 1fr; } }
+
+      #interests[data-scope="interests-v3"] .pillar { display: grid; grid-template-columns: auto 1fr; gap: 1rem; align-items: start; padding: 1rem 1rem 1rem 0; border-bottom: 1.5px dashed var(--rule); }
+      #interests[data-scope="interests-v3"] .pillar:last-child { border-bottom: none; }
+
+      #interests[data-scope="interests-v3"] .badge {
+        width: 40px; height: 40px; border-radius: 999px; display: grid; place-items: center; font-weight: 700; letter-spacing: .5px;
+        color: #06202a; background: var(--accent); box-shadow: 0 2px 0 rgba(0,0,0,.3);
+      }
+
+      #interests[data-scope="interests-v3"] .tags { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; margin: 0; }
+      #interests[data-scope="interests-v3"] .tags li { border: 1px solid var(--rule); padding: .26rem .6rem; border-radius: 999px; font-size: .8rem; color: var(--ink); background: rgba(241,245,249,.05); }
+
+      /* Anchor focus */
+      #interests:target[data-scope="interests-v3"] .ix-title { text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: .25rem; }
+    </style>
+  </section>
+
+  <section class="resume-section p-3 p-lg-5 d-flex flex-column bg-light" id="skills">
+    <div class="my-auto">
+      <h2 class="mb-1">
+        Technical Skills
+      </h2>
+      <p class="text-muted mb-4">
+        A concise map of my capabilities across chemical engineering, analytics, and software development.
+      </p>
+      
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h4>
+            Plastic Recycling
+          </h4>
+          <div class="bar" data-label="Thermal / Catalytic Pyrolysis" data-value="100">
+          </div>
+          <div class="bar" data-label="Chemical Recycling" data-value="97">
+          </div>
+          <div class="bar" data-label="Polyolefins (PE/PP) & PS" data-value="99">
+          </div>
+          <div class="bar" data-label="Engineered Plastics (PET, PU, PA)" data-value="78">
+          </div>
+          <div class="bar" data-label="Solvolysis" data-value="85">
+          </div>
+          <div class="bar" data-label="Processing & Extrusion" data-value="90">
+          </div>
+          <div class="bar" data-label="(rot, inj, blw) Molding" data-value="80">
+          </div>
+        </div>
+        <div class="skill-card">
+          <h4>
+            Process Modeling & Control
+          </h4>
+          <div class="bar" data-label="Process Design" data-value="95">
+          </div>
+          <div class="bar" data-label="Process Modeling & Simulation" data-value="96">
+          </div>
+          <div class="bar" data-label="Reactor Modeling" data-value="93">
+          </div>
+          <div class="bar" data-label="Process Control (PID/MPC)" data-value="90">
+          </div>
+          <div class="bar" data-label="Optimization & RTO" data-value="92">
+          </div>
+          <div class="bar" data-label="CFD / Heat & Mass Transfer" data-value="87">
+          </div>
+          <div class="bar" data-label="CO₂ Capture" data-value="85">
+          </div>
+        </div>
+        <div class="skill-card">
+          <h4>
+            Analytical & PAT
+          </h4>
+          <div class="bar" data-label="Chromatography (GCxGC, HPLC, LCMS)" data-value="99">
+          </div>
+          <div class="bar" data-label="Spectroscopy (NIR, FTIR, Raman)" data-value="75">
+          </div>
+          <div class="bar" data-label="Thermal (TGA, DSC)" data-value="91">
+          </div>
+          <div class="bar" data-label="SEM, TEM, XRD, BET" data-value="70">
+          </div>
+          <div class="bar" data-label="Polymer Characterization & Testing" data-value="86">
+          </div>
+          <div class="bar" data-label="GC Image" data-value="100">
+          </div>
+          <div class="bar" data-label="ChemStation, OpenLab CDS, Chromeleon" data-value="99">
+          </div>
+        </div>
+        <div class="skill-card">
+          <h4>
+            Chemical Engineering Software
+          </h4>
+          <div class="bar" data-label="Aspen HYSYS / Aspen Plus" data-value="98">
+          </div>
+          <div class="bar" data-label="gPROMS" data-value="95">
+          </div>
+          <div class="bar" data-label="Ansys Fluent" data-value="92">
+          </div>
+          <div class="bar" data-label="OpenFOAM" data-value="80">
+          </div>
+          <div class="bar" data-label="COMSOL" data-value="88">
+          </div>
+          <div class="bar" data-label="CHEMKIN" data-value="96">
+          </div>
+          <div class="bar" data-label="PRO II" data-value="77">
+          </div>
+        </div>
+        <div class="skill-card">
+          <h4>
+            Design & Productivity
+          </h4>
+          <div class="bar" data-label="AutoCAD" data-value="88">
+          </div>
+          <div class="bar" data-label="Adobe Illustrator" data-value="93">
+          </div>
+          <div class="bar" data-label="Adobe Photoshop" data-value="80">
+          </div>
+          <div class="bar" data-label="SolidWorks" data-value="85">
+          </div>
+          <div class="bar" data-label="EdrawMax" data-value="90">
+          </div>
+        </div>
+        <div class="skill-card">
+          <h4>
+            Programming
+          </h4>
+          <div class="bar" data-label="Python" data-value="90">
+          </div>
+          <div class="bar" data-label="C# (.NET)" data-value="85">
+          </div>
+          <div class="bar" data-label="C/C++" data-value="70">
+          </div>
+          <div class="bar" data-label="MATLAB" data-value="95">
+          </div>
+          <div class="bar" data-label="Fortran" data-value="85">
+          </div>
+          <div class="bar" data-label="SQL" data-value="88">
+          </div>
+          <div class="bar" data-label="HTML / CSS / JS" data-value="65">
+          </div>
+        </div>
+        <div class="skill-card">
+          <h4>
+            Data, AI & Tools
+          </h4>
+          <div class="bar" data-label="NumPy / SciPy / pandas" data-value="90">
+          </div>
+          <div class="bar" data-label="Matplotlib" data-value="95">
+          </div>
+          <div class="bar" data-label="Qt & PyQt / SymPy" data-value="93">
+          </div>
+          <div class="bar" data-label="Scikit-learn" data-value="80">
+          </div>
+          <div class="bar" data-label="TensorFlow / PyTorch" data-value="70">
+          </div>
+          <div class="bar" data-label="FastAPI / Django" data-value="75">
+          </div>
+          <div class="bar" data-label="Pydantic / SymPy" data-value="70">
+          </div>
+        </div>
+        <div class="skill-card">
+          <h4>
+            Platforms & DevOps
+          </h4>
+          <div class="bar" data-label="Git / GitHub" data-value="90">
+          </div>
+          <div class="bar" data-label="Docker" data-value="70">
+          </div>
+          <div class="bar" data-label="Linux (Ubuntu)" data-value="87">
+          </div>
+          <div class="bar" data-label="VS / VS Code / Eclipse" data-value="85">
+          </div>
+          <div class="bar" data-label="SQL Server / MySQL / Oracle / Access" data-value="91">
+          </div>
+        </div>
+      </div>
+      
+      <details class="mt-4">
+        <summary>
+          Full tools & techniques inventory
+        </summary>
+        <div class="tag-groups">
+          <div class="tag-card">
+            <h5>
+              Chemical Engineering & Simulation
+            </h5>
+            <div class="tags">
+              <span>
+                Aspen HYSYS
+              </span>
+              <span>
+                Aspen Plus
+              </span>
+              <span>
+                gPROMS
+              </span>
+              <span>
+                OpenFOAM
+              </span>
+              <span>
+                Ansys Fluent
+              </span>
+              <span>
+                COMSOL
+              </span>
+              <span>
+                CHEMKIN
+              </span>
+              <span>
+                Cantera
+              </span>
+              <span>
+                PRO II
+              </span>
+              <span>
+                OpenModelica
+              </span>
+            </div>
+          </div>
+          <div class="tag-card">
+            <h5>
+              Control, Modeling & Methods
+            </h5>
+            <div class="tags">
+              <span>
+                PID
+              </span>
+              <span>
+                MPC
+              </span>
+              <span>
+                Adaptive/Nonlinear Control
+              </span>
+              <span>
+                Optimization
+              </span>
+              <span>
+                RTO
+              </span>
+              <span>
+                CFD
+              </span>
+              <span>
+                Heat & Mass Transfer
+              </span>
+              <span>
+                Multiphase Flow
+              </span>
+              <span>
+                Reactor Modeling
+              </span>
+            </div>
+          </div>
+          <div class="tag-card">
+            <h5>
+              Analytical Techniques & PAT
+            </h5>
+            <div class="tags">
+              <span>
+                GC
+              </span>
+              <span>
+                GCxGC
+              </span>
+              <span>
+                HPLC
+              </span>
+              <span>
+                LC-MS
+              </span>
+              <span>
+                FID
+              </span>
+              <span>
+                TCD
+              </span>
+              <span>
+                MS
+              </span>
+              <span>
+                AED
+              </span>
+              <span>
+                RGA
+              </span>
+              <span>
+                NIR
+              </span>
+              <span>
+                FTIR
+              </span>
+              <span>
+                Raman
+              </span>
+              <span>
+                TGA
+              </span>
+              <span>
+                DSC
+              </span>
+              <span>
+                SEM
+              </span>
+              <span>
+                TEM
+              </span>
+              <span>
+                XRD
+              </span>
+              <span>
+                BET
+              </span>
+              <span>
+                Rheometer
+              </span>
+              <span>
+                MFI
+              </span>
+              <span>
+                Viscometer
+              </span>
+            </div>
+          </div>
+          <div class="tag-card">
+            <h5>
+              Programming Languages
+            </h5>
+            <div class="tags">
+              <span>
+                Python
+              </span>
+              <span>
+                C#
+              </span>
+              <span>
+                C/C++
+              </span>
+              <span>
+                Fortran
+              </span>
+              <span>
+                MATLAB
+              </span>
+              <span>
+                Visual Basic
+              </span>
+              <span>
+                SQL
+              </span>
+              <span>
+                HTML5
+              </span>
+              <span>
+                CSS
+              </span>
+              <span>
+                JavaScript
+              </span>
+            </div>
+          </div>
+          <div class="tag-card">
+            <h5>
+              Python & Data Ecosystem
+            </h5>
+            <div class="tags">
+              <span>
+                NumPy
+              </span>
+              <span>
+                SciPy
+              </span>
+              <span>
+                pandas
+              </span>
+              <span>
+                Matplotlib
+              </span>
+              <span>
+                Scikit-learn
+              </span>
+              <span>
+                TensorFlow
+              </span>
+              <span>
+                PyTorch
+              </span>
+              <span>
+                FastAPI
+              </span>
+              <span>
+                Django
+              </span>
+              <span>
+                Pydantic
+              </span>
+              <span>
+                SymPy
+              </span>
+              <span>
+                Tkinter
+              </span>
+            </div>
+          </div>
+          <div class="tag-card">
+            <h5>
+              Databases
+            </h5>
+            <div class="tags">
+              <span>
+                SQL Server
+              </span>
+              <span>
+                MySQL
+              </span>
+              <span>
+                Oracle
+              </span>
+              <span>
+                MS Access
+              </span>
+            </div>
+          </div>
+          <div class="tag-card">
+            <h5>
+              Design & Productivity
+            </h5>
+            <div class="tags">
+              <span>
+                AutoCAD
+              </span>
+              <span>
+                SolidWorks
+              </span>
+              <span>
+                Adobe Illustrator
+              </span>
+              <span>
+                Adobe Photoshop
+              </span>
+              <span>
+                Microsoft Office
+              </span>
+            </div>
+          </div>
+          <div class="tag-card">
+            <h5>
+              Quality, Safety & Compliance
+            </h5>
+            <div class="tags">
+              <span>
+                GMP
+              </span>
+              <span>
+                HAZOP
+              </span>
+              <span>
+                PAT
+              </span>
+              <span>
+                Six Sigma (principles)
+              </span>
+              <span>
+                FMEA
+              </span>
+              <span>
+                SPC
+              </span>
+              <span>
+                VCA
+              </span>
+            </div>
+          </div>
+          <div class="tag-card">
+            <h5>
+              Platforms & Dev
+            </h5>
+            <div class="tags">
+              <span>
+                Git
+              </span>
+              <span>
+                GitHub
+              </span>
+              <span>
+                Docker
+              </span>
+              <span>
+                Linux (Ubuntu)
+              </span>
+              <span>
+                Visual Studio
+              </span>
+              <span>
+                VS Code
+              </span>
+              <span>
+                Eclipse
+              </span>
+            </div>
+          </div>
+        </div>
+      </details>
+    </div>
+  </section>
+  
+  <section id="certificates" class="resume-section p-3 p-lg-5 d-flex flex-column">
+    <div class="my-auto">
+      <h2 class="mb-1">Certificates & Achievements</h2>
+      <p class="text-muted mb-4">A selection of professional certifications and distinctions.</p>
+
+      <div class="cert-grid">
+        
+        <article class="cert-card">
+          <a data-lightbox="certs" data-title="Marie Curie (C-PlaNeT) Program Certificate" href="img/marie.jpg" class="cert-media ">
+            <img src="img/marie.jpg" alt="Marie Curie program certificate" loading="lazy">
+          </a>
+          <div class="cert-body">
+            <h5 class="mb-1 mt-3">Marie Curie Program Certificate</h5>
+            <div class="cert-meta">C-PlaNeT consortium • EU</div>
+          </div>
+        </article>
+
+        
+        
+      </div>
+        <ul class="list-unstyled"></ul>
+          <h5 class="mb-1 mt-5">VCA Attest (Basic)</h5>
+          <div class="cert-meta">Safety certification &bull; Valid until 2033</div>
+          <h5 class="mb-1 mt-5">Ranked 27<sup>th</sup> out of ~8000 Chemical Engineers</h5>
+            <div class="cert-meta">Among the top 30 chemical engineers in Iran, ranked 27<sup>th</sup> in the national entrance exam.</div>
+            
+          
+        </ul>
+    </div>
+  </section>
+
+  <section class="back-image resume-section p-3 p-lg-5 d-flex flex-column" id="contact">
+    <div class="my-auto">
+      <h2 class="mb-5">
+        Contact
+      </h2>
+      <div class="row">
+        <div class="col-sm-6 col-md-5 col-lg-4">
+          
+          <ul class="contact-icons text-center mt-3" style="list-style-type:none;padding: 1px;">
+            
+            
+            <li class="fa fa-phone fa-2x" style="color:black">
+            </li>
+            <p class="text-center">
+              <font color="#282828">
+                +32465447713
+              </font>
+            </p>
+          </ul>
+        </div>
+        <div class="col-sm-6 col-md-7 col-lg-8">
+          <a class="btn btn-primary" href="mailto:bahman.goshayeshi@gmail.com">Send me an email</a>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+  
+  
+  
+  
+  <script src="vendor/jquery/jquery.min.js">
+  </script>
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js">
+  </script>
+  
+  <script src="vendor/jquery-easing/jquery.easing.min.js">
+  </script>
+  
+  <script src="js/resume.min.js?v=2025-08-12-1" defer>
+  </script>
+  <script src="js/lightbox.js">
+  </script>
+  <script src="js/main.js">
+  </script>
+</body>
+
+</html>
